@@ -1,0 +1,79 @@
+#request {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  .request {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: flex-start;
+    h1 {
+      font-weight: 800;
+      font-size: 46px;
+      line-height: 150%;
+    }
+    p {
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 160%;
+    }
+    button {
+      font-weight: 600;
+      font-size: 18px;
+      line-height: 150%;
+      color: white;
+      padding: 10px 30px;
+      border-radius: 100px;
+      background: #f4683f;
+    }
+  }
+}
+.modal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+  z-index: 1001;
+  width: 90%;
+  max-width: 400px;
+
+  h1 {
+    cursor: pointer;
+    margin-bottom: 10px;
+    color: red;
+  }
+  button {
+    padding: 10px 20px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    background-color: black;
+    color: wheat;
+  }
+}
+
+.modal input,
+.modal textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.modal textarea {
+  height: 100px;
+}
+
+.modal::backdrop {
+  backdrop-filter: blur(5px);
+}
